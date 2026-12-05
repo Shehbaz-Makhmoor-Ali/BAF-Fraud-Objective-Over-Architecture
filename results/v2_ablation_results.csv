@@ -1,0 +1,16 @@
+Stage,Features,Objective,Model,Time_s,Val_PRAUC,Test_PRAUC,Prec_at_80Rec,Actual_Test_Rec,Rec_at_5FPR
+A1_Base_v1_W89.67,51,Weight(89.67),LightGBM,63.5,0.1735,0.2078,7.29,75.77,47.55
+A1_Base_v1_W89.67,51,Weight(89.67),CatBoost,115.0,0.1809,0.2184,7.1,77.52,54.97
+A1_Base_v1_W89.67,51,Weight(89.67),GRU,93.4,0.1108,0.1344,3.7,82.14,43.77
+A2_Domain_W89.67,65,Weight(89.67),LightGBM,110.3,0.1779,0.202,7.13,75.91,46.08
+A2_Domain_W89.67,65,Weight(89.67),CatBoost,154.4,0.1822,0.2183,7.05,78.92,54.97
+A2_Domain_W89.67,65,Weight(89.67),GRU,96.7,0.1419,0.1594,5.17,78.22,45.38
+A3_Domain_IF_W89.67,66,Weight(89.67),LightGBM,65.7,0.1712,0.1961,6.54,77.31,50.98
+A3_Domain_IF_W89.67,66,Weight(89.67),CatBoost,132.0,0.1858,0.2192,7.01,79.27,56.44
+A3_Domain_IF_W89.67,66,Weight(89.67),GRU,97.4,0.1034,0.1172,4.45,80.25,39.99
+A4_Full_Hybrid_W89.67,68,Weight(89.67),LightGBM,106.8,0.1752,0.2059,7.05,75.77,48.81
+A4_Full_Hybrid_W89.67,68,Weight(89.67),CatBoost,139.8,0.183,0.2153,7.25,78.85,53.71
+A4_Full_Hybrid_W89.67,68,Weight(89.67),GRU,100.7,0.137,0.1614,5.22,79.06,42.93
+A5_Full_Hybrid_Focal,68,"Focal(0.85,2.0)",LightGBM,108.3,0.183,0.2154,7.25,76.96,54.9
+A5_Full_Hybrid_Focal,68,"Focal(0.85,2.0)",CatBoost,231.0,0.1846,0.2228,6.97,79.13,55.53
+A5_Full_Hybrid_Focal,68,"Focal(0.85,2.0)",GRU,97.7,0.1341,0.1665,5.61,78.92,44.54
